@@ -1,6 +1,6 @@
 module github.com/at-wat/s3iot/awss3v2
 
-go 1.24
+go 1.25
 
 replace github.com/at-wat/s3iot => ../
 
@@ -11,7 +11,7 @@ require (
 	github.com/aws/aws-sdk-go-v2/credentials v1.20.9
 	github.com/aws/aws-sdk-go-v2/feature/s3/transfermanager v0.4.16
 	github.com/aws/aws-sdk-go-v2/service/s3 v1.114.3
-	github.com/aws/smithy-go v1.28.5
+	github.com/aws/smithy-go v1.32.1
 )
 
 require (
